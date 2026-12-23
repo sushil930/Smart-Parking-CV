@@ -1,4 +1,4 @@
-# Project 38: Smart Parking Slot Occupancy Detection
+# Smart Parking Slot Occupancy Detection
 
 A lightweight, two-model computer vision pipeline comparing **classical OpenCV features + SVM** against **fine-tuned MobileNetV2 (TensorFlow/Keras)** on the **PKLot** dataset, paired with a **Gradio** live availability interface. Designed so heavy dataset access and GPU training run on **Kaggle** while local annotation and inference stay effortless on an 8 GB RAM laptop.
 
